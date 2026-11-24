@@ -23,9 +23,51 @@
 
 ---
 
-## 📖 About
+## 📖 About GLX Kräuterwald
 
-GLX Kräuterwald brings the herb forest of DIE Silbermuschel to Windows as its own program, without browser and without ads. The interface is German and English; the book content is German for now (English follows with version 0.1.1).
+### A herbal book in the middle of the forest
+
+GLX Kräuterwald brings the herb forest from silbermuschel.de to your Windows PC as a standalone program. At start the tree stumps grow out of the forest floor, the book flies in and opens, and two blossoming trees sway in the wind beside it. You browse at your own pace, without a browser and without ads.
+
+### Herbal lore: 149 medicinal herbs
+
+Every plant has its own page with picture, botanical name, effect, when and where to gather it and how to use it. Plus more than 200 recipes for teas, tinctures, ointments, syrups and compresses, each with ingredients in household measures and numbered steps. Where caution is needed, the warning comes first.
+
+### Bach flowers: all flowers and mixtures
+
+The second book contains the 38 Bach flowers and the rescue drops, arranged by mood, with a description of whom each flower is meant for. Plus 18 mixtures and how to make the essences with the sun and the boiling method.
+
+### Easy to look up
+
+Type into the search at the top what is bothering you or what you are looking for, for example cough, sleep, bruise, fear or letting go. Matching herbs, recipes and flowers appear while you type. One click on Look up and the book opens the right page.
+
+### Turn pages, enlarge, switch
+
+Large arrows at the bottom left and right of the book turn the pages and light up when you hover over them. The arrow keys turn pages too. Enlarge brings the book straight and full-screen to the front. A button switches between herbal lore and Bach flowers: the book slowly flies away, the stumps sink and come back up with the other book.
+
+### Intake
+
+The Intake button explains how teas, tinctures and Bach flowers are taken, and it can be printed.
+
+### Forest music and your own music
+
+Soft music plays in the forest if you like, with its own volume. In the settings you can choose your own music instead, for example an MP3 track that then plays in a loop.
+
+### Warm, clear, easy for everyone
+
+8 designs: Silbermuschel, Light, Ocean, Forest, Sunset, Ruby, Sand and Lavender. Large buttons, tooltips, built-in help and a description of what is in the books and what you can type into the search. Interface in German and English, the books themselves are in German.
+
+### Your computer, your books
+
+GLX Kräuterwald works on your PC, all content is included in the program. Only the update check asks glx-tools.de for a new version.
+
+### Important note
+
+The content does not replace a doctor, naturopath or pharmacist. For serious or persistent complaints, during pregnancy and for children, always seek professional advice.
+
+### Try it free for 14 days
+
+Try everything for 14 days without limits. After that you unlock the program with your licence key. Help and description remain readable without a licence.
 
 ---
 

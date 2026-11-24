@@ -23,9 +23,51 @@
 
 ---
 
-## 📖 Überblick
+## 📖 Über GLX Kräuterwald
 
-GLX Kräuterwald bringt den Kräuterwald von DIE Silbermuschel als eigenes Programm auf deinen Windows-PC, ohne Browser und ohne Werbung. Die Oberfläche ist Deutsch und Englisch, die Bücher selbst sind auf Deutsch.
+### Ein Kräuterbuch mitten im Wald
+
+GLX Kräuterwald bringt den Kräuterwald von silbermuschel.de als eigenes Programm auf deinen Windows-PC. Beim Start wachsen die Baumstümpfe aus dem Waldboden, das Buch fliegt herein und legt sich auf, daneben wiegen sich zwei blühende Bäume im Wind. Du blätterst in Ruhe, ganz ohne Browser und ohne Werbung.
+
+### Kräuterkunde: 149 Heilkräuter
+
+Jede Pflanze hat ihre eigene Seite mit Bild, botanischem Namen, Wirkung, wann und wo man sie sammelt und wie man sie anwendet. Dazu über 200 Rezepte für Tees, Tinkturen, Salben, Sirupe und Umschläge, jeweils mit Zutaten in Haushaltsmaßen und nummerierten Schritten. Wo Vorsicht geboten ist, steht die Warnung zuerst.
+
+### Bachblüten: alle Blüten und Mischungen
+
+Das zweite Buch enthält die 38 Bachblüten und die Notfalltropfen, nach Stimmungen geordnet, mit einer Beschreibung, für wen die Blüte gedacht ist. Dazu 18 Mischungen und die Herstellung der Essenzen nach der Sonnen- und der Kochmethode.
+
+### Einfach nachschlagen
+
+Oben in der Suche tippst du ein, was dir fehlt oder was du suchst, zum Beispiel Husten, Schlaf, Prellung, Angst oder Loslassen. Schon beim Tippen erscheinen passende Kräuter, Rezepte und Blüten. Ein Klick oder Nachschlagen, und das Buch schlägt die richtige Seite auf.
+
+### Blättern, vergrößern, wechseln
+
+Große Pfeile unten links und rechts am Buch blättern um und leuchten auf, wenn du mit der Maus darüberfährst. Blättern geht auch mit den Pfeiltasten. Mit Größer holst du das Buch gerade und bildschirmfüllend nach vorn. Ein Knopf wechselt zwischen Kräuterkunde und Bachblüten: Das Buch fliegt langsam davon, die Stümpfe tauchen ab und kommen mit dem anderen Buch wieder hoch.
+
+### Die Einnahme
+
+Der Knopf Einnahme erklärt, wie Tees, Tinkturen und Bachblüten eingenommen werden, und lässt sich ausdrucken.
+
+### Waldmusik und eigene Musik
+
+Im Wald läuft auf Wunsch leise Musik, mit eigener Lautstärke. In den Einstellungen kannst du stattdessen deine eigene Musik wählen, zum Beispiel ein MP3-Stück, das dann in Dauerschleife spielt.
+
+### Warm, übersichtlich, für jeden leicht
+
+8 Designs: Silbermuschel, Hell, Ozean, Wald, Abendrot, Rubin, Sand und Lavendel. Große Knöpfe, Hinweise beim Zeigen mit der Maus, eine eingebaute Hilfe und eine Beschreibung, was in den Büchern steht und was man in die Suche eingeben kann. Oberfläche auf Deutsch und Englisch, die Bücher selbst sind auf Deutsch.
+
+### Dein Rechner, deine Bücher
+
+GLX Kräuterwald arbeitet auf deinem PC, alle Inhalte sind im Programm enthalten. Nur die Update-Suche fragt bei glx-tools.de nach einer neuen Version.
+
+### Wichtiger Hinweis
+
+Die Inhalte ersetzen keinen Arzt, Heilpraktiker oder Apotheker. Bei ernsten oder anhaltenden Beschwerden, in der Schwangerschaft und bei Kindern bitte immer fachlichen Rat einholen.
+
+### 14 Tage kostenlos testen
+
+Probiere alles 14 Tage lang ohne Einschränkung aus. Danach schaltest du das Programm mit deinem Lizenzschlüssel frei. Hilfe und Beschreibung bleiben auch ohne Lizenz lesbar.
 
 ---
 
