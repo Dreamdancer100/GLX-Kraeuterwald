@@ -126,6 +126,50 @@ Try everything for 14 days without limits. After that you unlock the program wit
 
 ---
 
+## 🌿 What's inside GLX Kräuterwald
+
+GLX Kräuterwald contains **two books**: the **herbal** with native healing herbs and wild plants, and the **Bach flower book** after Edward Bach. The herbal follows the tradition of European folk medicine made famous by Maria Treben, including the **Swedish bitters after Maria Treben** (the small recipe with eleven ingredients). All texts are written from scratch. (The books themselves are in German.)
+
+### 📗 Book 1: Herbal
+
+- **149 healing herbs and wild plants**, each with its own page: picture, German and botanical name, plant family, folk names, parts used, harvest time, how to recognise it, traditional use and preparation.
+- From **chamomile, marigold, St John's wort, ribwort plantain, nettle, dandelion, elder, arnica, comfrey and valerian** to herbs from around the world such as **ashwagandha, tulsi, brahmi, gotu kola, jiaogulan, damiana and Siberian ginseng**.
+- **230 recipes and guides**, each with ingredients in household measures, numbered steps, time, shelf life and storage:
+  - **Teas and cold infusions**: cold, cough, sleep, stomach, kidney, heart, vein, menopause and children's cough tea and more
+  - **Tinctures**: Swedish bitters, melissa spirit, St John's wort, arnica, valerian and echinacea tincture and more
+  - **Ointments and oils**: marigold, comfrey and wound ointment, St John's wort red oil, lavender oil, headache oil and more
+  - **Syrups, honey and liqueurs**: plantain, elderflower and cough syrup, dandelion honey, herbal liqueur, oxymel
+  - **Wraps, compresses, baths and inhalations**: calf wraps, curd wraps, onion pouch, hay-flower sack, mustard foot bath, herbal steam bath, sitz bath
+  - **Wild-herb cooking**: wild garlic pesto, Frankfurt green sauce, wild-herb salad and soup, herb salt, dandelion coffee, May wine punch
+  - **House and garden**: nettle manure, moth sachets, soapwort for wool, hair tonic
+- **12 honest explanations of what not to do**, e.g. coltsfoot, greater celandine, rue or pasque flower: no recipe, but the reason why not. Where caution is needed, the warning always comes first.
+
+<details>
+<summary><b>Show all 149 plants of the herbal (German names)</b></summary>
+
+Acker-Senf, Ackerschachtelhalm, Alant, Andorn, Anis, Arnika, Ashitaba, Ashwagandha, Augentrost, Aztekisches Süßkraut, Baldrian, Barbarakraut, Basilikum, Behaartes Schaumkraut, Beifuß, Beinwell, Benediktenkraut, Bittere Schleifenblume, Blutwurz, Bockshornklee, Bohnenkraut, Borretsch, Brahmi, Brennnessel, Brunnenkresse, Bärlapp, Bärlauch, Bärwurz, Currykraut, Damiana, Dill, Diptam-Dost, Dornige Hauhechel, Duftveilchen, Eberraute, Echtes Labkraut, Ehrenpreis, Eibisch, Eisenkraut, Engelwurz, Erdrauch, Estragon, Fenchel, Fieberklee, Franzosenkraut, Frauenmantel, Gartenmelde, Gefingerter Lerchensporn, Gelber Steinklee, Giersch, Goldmelisse, Goldrute, Gotu Kola, Gundermann, Guter Heinrich, Gänseblümchen, Gänsefingerkraut, Hagebutte, Herzgespann, Hirtentäschel, Holunder, Hopfen, Huflattich, Jiaogulan, Johanniskraut, Kamille, Kanadische Goldrute, Kapuzinerkresse, Karde, Katzenminze, Kerbel, Klatschmohn, Kleine Braunelle, Klettenlabkraut, Knoblauchsrauke, Kopfiger Thymian, Koriander, Kornblume, Kriechender Günsel, Königskerze, Küchenschelle, Kümmel, Lavendel, Lein, Liebstöckel, Linde, Lungenkraut, Löwenzahn, Majoran, Malve, Mariendistel, Marokkanische Minze, Melisse, Mutterkraut, Mädesüß, Mönchspfeffer, Nachtkerze, Natternkopf, Odermennig, Olivenkraut, Oregano, Perilla, Petersilie, Pfefferminze, Pilzkraut, Pimpinelle, Purpurrote Taubnessel, Quendel, Rainfarn, Ringelblume, Rosmarin, Rotklee, Salbei, Sauerampfer, Schafgarbe, Scharbockskraut, Schlüsselblume, Schnittlauch, Schwarzkümmel, Schöllkraut, Seifenkraut, Sonnenhut, Spitzwegerich, Stevia, Süßdolde, Süßholz, Taigawurzel, Taubnessel, Tausendgüldenkraut, Tellerkraut, Teufelskralle, Thai-Basilikum, Thymian, Tripmadam, Tulsi, Vietnamesischer Koriander, Vogelmiere, Waldmeister, Walnuss, Wegwarte, Weinraute, Weißer Gänsefuß, Weißer Senf, Wermut, Wiesenknopf, Wiesensalbei, Wiesenschaumkraut, Wilde Möhre, Ysop
+
+</details>
+
+### 🌸 Book 2: Bach flowers
+
+- **All 38 Bach flowers** with German, English and botanical names, sorted into Edward Bach's **seven emotional groups**: which mood the flower is meant for, what it is meant to help with and how to recognise the state.
+- Plus the **emergency drops** (Rescue Remedy: Cherry Plum, Clematis, Impatiens, Rock Rose, Star of Bethlehem).
+- **Blends for life situations**: exam nerves, sleeplessness, change, separation, restless children, self-confidence, exhaustion, letting go, decisions, irritability, birth and animals.
+- **Making and taking them**: sun method, boiling method, dosage bottle, rock water and having blends mixed at the pharmacy.
+
+| Emotional group | Bach flowers |
+|---|---|
+| Fear | Aspen, Cherry Plum, Mimulus, Red Chestnut, Rock Rose |
+| Uncertainty | Cerato, Gentian, Gorse, Hornbeam, Scleranthus, Wild Oat |
+| Insufficient interest in the present | Chestnut Bud, Clematis, Honeysuckle, Mustard, Olive, White Chestnut, Wild Rose |
+| Loneliness | Heather, Impatiens, Water Violet |
+| Over-sensitivity to influences | Agrimony, Centaury, Holly, Walnut |
+| Despondency and despair | Crab Apple, Elm, Larch, Oak, Pine, Star of Bethlehem, Sweet Chestnut, Willow |
+| Over-care for the welfare of others | Beech, Chicory, Rock Water, Vervain, Vine |
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)

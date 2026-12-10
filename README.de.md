@@ -126,6 +126,50 @@ Probiere alles 14 Tage lang ohne Einschränkung aus. Danach schaltest du das Pro
 
 ---
 
+## 🌿 Was im Kräuterwald steckt
+
+GLX Kräuterwald enthält **zwei Bücher**: die **Kräuterkunde** mit heimischen Heilkräutern und Wildpflanzen und das **Bachblüten-Buch** nach Edward Bach. Die Kräuterkunde steht in der Tradition der europäischen Volksheilkunde, wie sie Maria Treben bekannt gemacht hat. Dazu gehört auch der **Schwedenbitter nach Maria Treben** (die kleine Rezeptur mit elf Bestandteilen). Alle Texte sind selbst geschrieben.
+
+### 📗 Buch 1: Kräuterkunde
+
+- **149 Heilkräuter und Wildpflanzen**, jede mit eigener Seite: Bild, deutscher und botanischer Name, Pflanzenfamilie, Volksnamen, verwendete Pflanzenteile, Sammelzeit, woran man sie erkennt, wofür sie traditionell verwendet wird und wie man sie zubereitet.
+- Von **Kamille, Ringelblume, Johanniskraut, Spitzwegerich, Brennnessel, Löwenzahn, Holunder, Arnika, Beinwell und Baldrian** bis zu Kräutern aus aller Welt wie **Ashwagandha, Tulsi, Brahmi, Gotu Kola, Jiaogulan, Damiana und Taigawurzel**.
+- **230 Rezepte und Anleitungen**, jeweils mit Zutaten in Haushaltsmaßen, nummerierten Schritten, Dauer, Haltbarkeit und Lagerung:
+  - **Tees und Kaltauszüge**, z. B. Erkältungstee, Hustentee, Schlaftee, Magentee, Nierentee, Herztee, Venentee, Wechseljahrestee, Kinderhustentee
+  - **Tinkturen und Ansätze**, z. B. Schwedenbitter, Melissengeist, Johanniskraut-, Arnika-, Baldrian- und Sonnenhut-Tinktur
+  - **Salben und Öle**, z. B. Ringelblumensalbe, Beinwellsalbe, Wundsalbe, Johanniskraut-Rotöl, Lavendelöl, Kopfschmerzöl
+  - **Sirupe, Honig und Liköre**, z. B. Spitzwegerich-, Holunderblüten- und Hustensirup, Löwenzahnhonig, Kräuterlikör, Oxymel
+  - **Wickel, Umschläge, Bäder und Inhalationen**, z. B. Wadenwickel, Quarkwickel, Zwiebelsäckchen, Heublumensack, Senf-Fußbad, Kräuterdampfbad, Sitzbad
+  - **Küche mit Wildkräutern**, z. B. Bärlauchpesto, Grüne Soße, Wildkräutersalat und -suppe, Kräutersalz, Löwenzahnkaffee, Maibowle
+  - **Haus und Garten**, z. B. Brennnesseljauche, Mottenkissen, Seifenkraut für Wolle, Haarwasser
+- **12 ehrliche Erklärungen, wovon abgeraten wird**, z. B. bei Huflattich, Schöllkraut, Weinraute oder Küchenschelle: Dort steht kein Rezept, sondern warum man es nicht machen sollte. Wo Vorsicht nötig ist, steht die Warnung immer zuerst.
+
+<details>
+<summary><b>Alle 149 Pflanzen der Kräuterkunde anzeigen</b></summary>
+
+Acker-Senf, Ackerschachtelhalm, Alant, Andorn, Anis, Arnika, Ashitaba, Ashwagandha, Augentrost, Aztekisches Süßkraut, Baldrian, Barbarakraut, Basilikum, Behaartes Schaumkraut, Beifuß, Beinwell, Benediktenkraut, Bittere Schleifenblume, Blutwurz, Bockshornklee, Bohnenkraut, Borretsch, Brahmi, Brennnessel, Brunnenkresse, Bärlapp, Bärlauch, Bärwurz, Currykraut, Damiana, Dill, Diptam-Dost, Dornige Hauhechel, Duftveilchen, Eberraute, Echtes Labkraut, Ehrenpreis, Eibisch, Eisenkraut, Engelwurz, Erdrauch, Estragon, Fenchel, Fieberklee, Franzosenkraut, Frauenmantel, Gartenmelde, Gefingerter Lerchensporn, Gelber Steinklee, Giersch, Goldmelisse, Goldrute, Gotu Kola, Gundermann, Guter Heinrich, Gänseblümchen, Gänsefingerkraut, Hagebutte, Herzgespann, Hirtentäschel, Holunder, Hopfen, Huflattich, Jiaogulan, Johanniskraut, Kamille, Kanadische Goldrute, Kapuzinerkresse, Karde, Katzenminze, Kerbel, Klatschmohn, Kleine Braunelle, Klettenlabkraut, Knoblauchsrauke, Kopfiger Thymian, Koriander, Kornblume, Kriechender Günsel, Königskerze, Küchenschelle, Kümmel, Lavendel, Lein, Liebstöckel, Linde, Lungenkraut, Löwenzahn, Majoran, Malve, Mariendistel, Marokkanische Minze, Melisse, Mutterkraut, Mädesüß, Mönchspfeffer, Nachtkerze, Natternkopf, Odermennig, Olivenkraut, Oregano, Perilla, Petersilie, Pfefferminze, Pilzkraut, Pimpinelle, Purpurrote Taubnessel, Quendel, Rainfarn, Ringelblume, Rosmarin, Rotklee, Salbei, Sauerampfer, Schafgarbe, Scharbockskraut, Schlüsselblume, Schnittlauch, Schwarzkümmel, Schöllkraut, Seifenkraut, Sonnenhut, Spitzwegerich, Stevia, Süßdolde, Süßholz, Taigawurzel, Taubnessel, Tausendgüldenkraut, Tellerkraut, Teufelskralle, Thai-Basilikum, Thymian, Tripmadam, Tulsi, Vietnamesischer Koriander, Vogelmiere, Waldmeister, Walnuss, Wegwarte, Weinraute, Weißer Gänsefuß, Weißer Senf, Wermut, Wiesenknopf, Wiesensalbei, Wiesenschaumkraut, Wilde Möhre, Ysop
+
+</details>
+
+### 🌸 Buch 2: Bachblüten
+
+- **Alle 38 Bachblüten** mit deutschem, englischem und botanischem Namen, in den **sieben Gefühlsgruppen** nach Edward Bach: für welche Stimmung die Blüte gedacht ist, wozu sie verhelfen soll und woran man den Zustand erkennt.
+- Dazu die **Notfalltropfen** (Rescue Remedy aus Cherry Plum, Clematis, Impatiens, Rock Rose und Star of Bethlehem).
+- **Mischungen für Lebenslagen**: Prüfungsangst, Schlaflosigkeit, Veränderungen, Trennung, unruhige Kinder, Selbstvertrauen, Erschöpfung, Loslassen, Entscheidungen, Reizbarkeit, Geburt und Tiere.
+- **Herstellung und Einnahme**: Sonnenmethode, Kochmethode, Einnahmeflasche, Felsquellwasser und Mischungen in der Apotheke anmischen lassen.
+
+| Gefühlsgruppe | Bachblüten |
+|---|---|
+| Angst und Sorge | Aspen, Cherry Plum, Mimulus, Red Chestnut, Rock Rose |
+| Unsicherheit | Cerato, Gentian, Gorse, Hornbeam, Scleranthus, Wild Oat |
+| Mangelndes Interesse an der Gegenwart | Chestnut Bud, Clematis, Honeysuckle, Mustard, Olive, White Chestnut, Wild Rose |
+| Einsamkeit | Heather, Impatiens, Water Violet |
+| Überempfindlichkeit gegenüber Einflüssen | Agrimony, Centaury, Holly, Walnut |
+| Mutlosigkeit und Verzweiflung | Crab Apple, Elm, Larch, Oak, Pine, Star of Bethlehem, Sweet Chestnut, Willow |
+| Übergroße Sorge um das Wohl anderer | Beech, Chicory, Rock Water, Vervain, Vine |
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Windows 10 oder Windows 11 (64 Bit)
