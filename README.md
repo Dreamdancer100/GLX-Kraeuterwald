@@ -159,6 +159,19 @@ For support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 The GLX program family
+
+GLX Kräuterwald belongs to these GLX program groups:
+
+**Card reading & herbal lore** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-lifestyle&type=repositories)
+- [GLX Kartenlegen](https://github.com/Dreamdancer100/GLX-Kartenlegen) – card reading: Lenormand, Tarot, Kipper and more
+
+🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 License
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. All rights reserved.  
